@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+      
+ <head>
+    <meta charset = "UTF-8">    
+    <meta name="viewport" content = "width=device-width, initial-scale=1.0">   
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cookie&family=Parisienne&family=Roboto+Slab:wght@100..900&display=swap" rel="stylesheet">
+    <title>My shopping cart - H&Y Jewels</title>   
+    <link rel="stylesheet" href="style.css"> 
+   
+ </head>
+  <body>
+   <header class="main-header">
+      <img src="logo.jpg" class="nav-logo" alt="H&Y Jewls logo">
+      <nav class="navigation">
+         <a href="index.html">Home</a>
+         <a href="search.html">Search</a>
+         <a href="categories.html">Categories</a>
+         <a href="shopping cart.html">My cart</a>
+         <form class="search-container" action="search.php" method="GET">
+            <input type="text" name="query" placeholder="Search a product..." class="search-input">
+            <button type="submit" class="search-btn">Search</button>
+          </form>
+         <a href="signin.html" class="btn-signing">Sign in</a>
+         <a href="signup.html" class="btn-signing">Sign up</a>
+      </nav>
+   </header>
+   <section class="cart-page">
+
+   <h1 class="page-title" style="font-family: Arial;color:black">My Cart 🛒</h1>
+   <div class="user-balance"style="background :#f0f7ff;paddinf:10px;margin-bottom:20px;border-left:5px solid #2c3e50;">
+    <p >Current balance:<strong>1000.00 $</strong></p>
+   </div>
+   <div class="cart-layout">
+    <div class="cart-items">
+        <div class="cart-item">
+            <img src="product1.jpg"alt="Gold ring" class="cart-item-img">
+            <div class="cart-item-details">
+                <p class="cart-item-name">Gold diamond ring</p>
+                <p class="cart-item-cat">Rings</p>
+                <p class="cart-item-price">1200 DA</p>
+
+            </div>
+            <div class="cart-item-qty">
+                <button type="button">-</button>
+                <strong class="qty">1</strong>
+                <button type="button">+</button>
+
+            </div>
+            <div class="cart-item-total">1200 DA</div>
+            <button class="btn-remove">Remove</button>
+         
+        </div>
+        <a href="index.html" class="btn-continue">Continue Shopping</a>
+
+    </div>
+    <div class="cart-summary">
+        <h2>Order summary</h2>
+        <div class="summary-line">
+            <p>Subtotal</p>
+            <p><strong>3500 DA</strong></p>
+        </div>
+        <div class="summary-line">
+            <p>Shipping</p>
+            <p style="color:green;"><strong>Free</strong></p>
+        </div>
+        <hr>
+        <div class="summary-line summary-total">
+            <p>Total</p>
+            <p><strong>3500 DA</strong></p>
+        </div>
+        <a href="checkout.html" class="btn-checkout">Proceed to checkout</a>
+        <p class="safe-badge">🔒 Secure checkout</p>
+    </div>
+   </div>
+   </section>
+ 
+    
+ 
+  </body>
+</html>
+ 
